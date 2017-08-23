@@ -1,5 +1,5 @@
 ### a)
-$ vim <nome do arquivo>
+$ vim < nome do arquivo >
 ### b)
 $ find *.java
 ### c)
@@ -11,8 +11,8 @@ $ ls -f *main*.java
 ### (i)
 O comando history permite ver os últimos comandos executados no terminal, ele oferece a possibilidade de executar um dos comandos listados, e até de alterar o histórico de um comando executado
 ### (ii)
-$ man <comando>
+$ man < comando >
 ### (iii)
 rsync é um comando utilizado para transferir, copiar e atualizar arquivos e diretórios remotos
 ### (iv)
-$ tail <nome do arquivo>
+$ tail < nome do arquivo >

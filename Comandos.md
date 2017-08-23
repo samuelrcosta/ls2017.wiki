@@ -1,5 +1,3 @@
-# Comandos
-
 ### a)
 $ vim <nome do arquivo>
 ### b)

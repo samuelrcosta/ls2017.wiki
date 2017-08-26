@@ -1,7 +1,7 @@
 ### a)
 $ vim < nome do arquivo >
 ### b)
-$ find *.java
+$ ls -lS find *.java
 ### c)
 $ ls *Teste.java | wc -l
 ### d)

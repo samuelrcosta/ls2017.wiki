@@ -5,6 +5,6 @@ Essa ferramenta monitora e soluciona problemas de uma aplicação, monitorando a
 
 #### Algumas imagens da execução do VisualVM na aplicação java [Frogger](https://github.com/vitalius/Frogger) estão abaixo:  
 
-![print1](https://user-images.githubusercontent.com/19656573/31921997-489e2cfe-b851-11e7-9d98-810733b235ab.PNG)  
+![print1](https://user-images.githubusercontent.com/19656573/31922280-d7ddd5c6-b852-11e7-935a-45750979dc98.PNG)  
 
-![print2](https://user-images.githubusercontent.com/19656573/31921998-48d69724-b851-11e7-9dc8-1929c14325f0.PNG)
+![print2](https://user-images.githubusercontent.com/19656573/31922281-d812deb0-b852-11e7-8d5e-e8903c9cb51e.PNG)

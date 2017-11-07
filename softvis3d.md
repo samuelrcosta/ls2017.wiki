@@ -1,5 +1,3 @@
-# SoftVis 3D
-
 ### (b)
 A ferramenta mostra em uma visão 3d usando a metáfora de uma cidade para representar a estrutura do código. Ele mostra a estrutura do código de acordo com a complexidade, cobertura de código, número de autores, problemas, novos problemas, problemas em aberto e por nome de pacote.  
 
